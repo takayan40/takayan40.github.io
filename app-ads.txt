@@ -1,0 +1,3 @@
+google.com, pub-9282618804405210, DIRECT, f08c47fec0942fa0
+ironsrc.com, 623955, DIRECT, 79929e88b2ba73bc
+unity3d.com, 4288772, DIRECT, 96cabb5fbdde37a7
